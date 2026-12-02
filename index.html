@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miu's Secret Letters – a cozy hidden-letter puzzle game</title>
+<meta name="description" content="Help a brave little cat find its way home, one secret letter at a time. 120 hand-made puzzles and a comic story. Free on Google Play.">
+<meta property="og:title" content="Miu's Secret Letters">
+<meta property="og:description" content="120 hand-made hidden-letter puzzles and a comic story about a brave cat finding home.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --bg: #1d1530; --ink: #f6ead2; --muted: #c9bba3; --gold: #ffcf6e; --card: #2a1f40; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Georgia, "Times New Roman", serif; }
+  a { color: var(--gold); }
+  .hero { position: relative; min-height: 70vh; display: flex; align-items: flex-end; background: #120d09 url(img/hero_wide.jpg) center/cover no-repeat; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(29,21,48,.15) 30%, rgba(29,21,48,.95)); }
+  .hero .in { position: relative; z-index: 1; padding: 32px 20px 40px; max-width: 960px; margin: 0 auto; width: 100%; }
+  h1 { font-size: clamp(36px, 7vw, 64px); line-height: 1.05; margin: 0 0 12px; color: var(--gold); text-shadow: 0 3px 12px rgba(0,0,0,.6); }
+  .tag { font-size: clamp(18px, 3vw, 22px); max-width: 620px; margin: 0 0 22px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; background: var(--gold); color: #2a1840; text-decoration: none; font-weight: bold; padding: 14px 22px; border-radius: 14px; font-family: system-ui, sans-serif; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+  .btn img { width: 28px; height: 28px; border-radius: 6px; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 20px 48px; }
+  h2 { color: var(--gold); font-size: 26px; margin: 40px 0 12px; }
+  ul { padding-left: 20px; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-top: 16px; }
+  .shots img { width: 100%; border-radius: 14px; display: block; box-shadow: 0 8px 22px rgba(0,0,0,.4); }
+  footer { border-top: 1px solid #3a2d55; padding: 22px 20px 40px; text-align: center; color: var(--muted); font-size: 15px; font-family: system-ui, sans-serif; }
+  footer a { margin: 0 8px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="in">
+    <h1>Miu's Secret Letters</h1>
+    <p class="tag">Help a brave little cat find its way home, one secret letter at a time.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.kwanggary.miusecretletters"><img src="img/icon.png" alt="">Get it on Google Play</a>
+  </div>
+</header>
+<main>
+  <p>Miu is a long way from home, and every step of the road is a secret letter. Slide, fold, light up, weigh and line up everyday objects until the hidden code appears, then tap it in on the wooden keypad. There are almost no words to read: if you look closely, the world spells the answer for you.</p>
+  <h2>What's inside</h2>
+  <ul>
+    <li>120 hand-made puzzles across 10 chapters, and no two play the same</li>
+    <li>A heart-warming comic story about a stolen cat and the long road to a real home</li>
+    <li>One-thumb play in portrait, short levels of about a minute</li>
+    <li>Free hints as you play; watching a video for extra hints is always optional</li>
+    <li>Works offline, progress saves automatically</li>
+  </ul>
+  <div class="shots">
+    <img src="img/shot2.jpg" alt="Wipe the rain away to find the hidden word" loading="lazy">
+    <img src="img/shot3.jpg" alt="Turn each pot until the letters line up" loading="lazy">
+    <img src="img/shot4.jpg" alt="Bounce the light to call for help" loading="lazy">
+    <img src="img/shot5.jpg" alt="Look at it from the right angle" loading="lazy">
+  </div>
+  <h2>Contact</h2>
+  <p>Questions or feedback: <a href="mailto:daiduong1993t@gmail.com">daiduong1993t@gmail.com</a></p>
+</main>
+<footer>
+  © 2026 Zimo Studio ·
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+</footer>
+</body>
+</html>
